@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container1{
+    background-color:plum;
+    width:650px;
+    height:400px;
+    margin-top: 50px;
+    border:2px solid brown;
+    padding-top:20px;
+}
+.container2{
+    background-color:lightskyblue;
+    width:650px;
+    height:400px;
+    margin-top: 50px;
+    border:2px solid black;
+    padding-top:20px;
+}
+.container3{
+    background-color:olivedrab;
+    width:650px;
+    height:400px;
+    margin-top: 50px;
+    border:2px solid black;
+    padding-top:20px;
+}
